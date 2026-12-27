@@ -1,2 +1,2 @@
 streamlit
-mcp
+mcp<2
